@@ -65,6 +65,7 @@ filter:
     - binary_sensor.mijia_motion_basement_stairs_down_occupancy
     - binary_sensor.mijia_motion_basement_stairs_up_occupancy
     - binary_sensor.mijia_motion_bathroom_occupancy
+    - binary_sensor.bathroom_sensor_bathroom_sensor_bathroom_pir_motion
     - binary_sensor.mijia_motion_entrance_occupancy
     - binary_sensor.mijia_motion_garden_occupancy
     - binary_sensor.mijia_motion_kitchen_occupancy

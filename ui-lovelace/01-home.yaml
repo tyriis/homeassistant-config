@@ -625,7 +625,7 @@ sections:
           - type: entity
             show_state: true
             show_icon: true
-            entity: binary_sensor.sensor_bathroom_sr501_pir_motion
+            entity: group.motion_bathroom
           - type: entity
             show_state: true
             show_icon: true
@@ -649,7 +649,7 @@ sections:
         entity: light.sensor_bathroom_nightlight
         name: Nightlight
       - type: tile
-        entity: binary_sensor.sensor_bathroom_sr501_pir_motion
+        entity: group.motion_bathroom
         show_entity_picture: false
         state_content:
           - state

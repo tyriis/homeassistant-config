@@ -1,0 +1,5 @@
+---
+name: motion bathroom
+entities:
+  - binary_sensor.bathroom_sensor_bathroom_sensor_bathroom_pir_motion
+  - binary_sensor.mijia_motion_bathroom_occupancy
