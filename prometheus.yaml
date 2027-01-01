@@ -22,7 +22,6 @@ filter:
     - sensor.aqara_climate_laundryroom_temperature
     - sensor.aqara_climate_livingroom_temperature
     - sensor.aqara_climate_office_temperature
-    - sensor.sensor_bathroom_htu21d_temperature
     - sensor.sensor_heating_temperature_flow_groundfloor
     - sensor.sensor_heating_temperature_flow_upstairs
     - sensor.sensor_heating_temperature_return_groundfloor
@@ -39,13 +38,11 @@ filter:
     - sensor.aqara_climate_laundryroom_humidity
     - sensor.aqara_climate_livingroom_humidity
     - sensor.aqara_climate_office_humidity
-    - sensor.sensor_bathroom_htu21d_humidity
     # esphome status sensors
     - binary_sensor.light_alexroom_status
     - binary_sensor.light_stairs_status
     - binary_sensor.sensor_alexroom_status
     - binary_sensor.sensor_basement_status
-    - binary_sensor.sensor_bathroom_status
     - binary_sensor.sensor_bedroom_status
     - binary_sensor.sensor_domiroom_status
     - binary_sensor.sensor_heating_status
