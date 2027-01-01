@@ -6,12 +6,20 @@ mode: single
 triggers:
   - trigger: state
     entity_id:
-      - binary_sensor.sensor_bathroom_sensor_bathroom_sr501_pir_motion
+      - group.motion_bathroom
     to: "on"
   - trigger: state
     entity_id:
-      - binary_sensor.sensor_bathroom_sensor_bathroom_sr501_pir_motion
+      - group.motion_bathroom
     to: "off"
+    for:
+      hours: 0
+      minutes: 10
+      seconds: 0
+  - trigger: state
+    entity_id:
+      - light.skylight_8a41
+    to: "on"
     for:
       hours: 0
       minutes: 10
@@ -21,7 +29,7 @@ actions:
   - choose:
       - conditions:
           - condition: state
-            entity_id: binary_sensor.sensor_bathroom_sensor_bathroom_sr501_pir_motion
+            entity_id: group.motion_bathroom
             state: "on"
           - condition: time
             after: "08:00:00"
@@ -42,7 +50,7 @@ actions:
               logger: homeassistant.components.automation.bathroom_nanoleaf
       - conditions:
           - condition: state
-            entity_id: binary_sensor.sensor_bathroom_sensor_bathroom_sr501_pir_motion
+            entity_id: group.motion_bathroom
             state: "on"
           - condition: time
             after: "00:00:00"
@@ -63,7 +71,7 @@ actions:
               logger: homeassistant.components.automation.bathroom_nanoleaf
       - conditions:
           - condition: state
-            entity_id: binary_sensor.sensor_bathroom_sensor_bathroom_sr501_pir_motion
+            entity_id: group.motion_bathroom
             state: "off"
             for:
               hours: 0
