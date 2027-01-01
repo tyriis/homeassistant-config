@@ -646,7 +646,7 @@ sections:
           - state
           - effect
       - type: tile
-        entity: light.sensor_bathroom_nightlight
+        entity: light.bathroom_sensor_bathroom_sensor_bathroom_light
         name: Nightlight
       - type: tile
         entity: group.motion_bathroom
