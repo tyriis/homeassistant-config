@@ -511,6 +511,12 @@ sections:
                 tap_action:
                   action: navigate
                   navigation_path: "#motion_livingroom"
+              - type: tile
+                entity: binary_sensor.mijia_motion_kitchen_occupancy
+                name: Kitchen
+                tap_action:
+                  action: navigate
+                  navigation_path: "#motion_livingroom"
           - type: horizontal-stack
             cards:
               - type: tile
@@ -522,20 +528,11 @@ sections:
                   action: navigate
                   navigation_path: "#motion_livingroom"
               - type: tile
-                entity: binary_sensor.mijia_motion_kitchen_occupancy
-                name: Kitchen
-                tap_action:
-                  action: navigate
-                  navigation_path: "#motion_livingroom"
-          - type: horizontal-stack
-            cards:
-              - type: tile
                 entity: binary_sensor.mijia_motion_stairs_occupancy
                 name: Stairs
                 tap_action:
                   action: navigate
                   navigation_path: "#motion_livingroom"
-              - type: custom:mushroom-empty-card
           - type: heading
             heading: Environment
             heading_style: title
